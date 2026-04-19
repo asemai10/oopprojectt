@@ -1,0 +1,5 @@
+MCQ|2|rffrijo|100|rr;dd;dd;xx|2
+TF|3|is it true that cat cant fly?|10|false
+SA|4|when was discovered first gold?|2|1503 japan
+TF|5|seoul from korea?|1|true
+MCQ|6|when was discovered first gold?|10|1848;4600-4200 BC;100AD|1
